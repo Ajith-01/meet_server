@@ -14,7 +14,7 @@ const server = http.createServer(app);
 // The cors option is important to allow your frontend (which will be on a different port) to connect.
 const io = new Server(server, {
     cors: {
-        origin: "https://video-meet-nh7m.vercel.app/", // WARNING: For development only. Use your frontend URL (e.g., http://localhost:3000) in production.
+        origin: "https://video-meet-nh7m.vercel.app", // WARNING: For development only. Use your frontend URL (e.g., http://localhost:3000) in production.
         methods: ["GET", "POST"]
     }
 });
